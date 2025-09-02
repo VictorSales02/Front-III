@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    
+</head>
+<body>
+    <script scr="revisao.js"> </script>
+    <h1>Bem Vindo a Bibiloteca Farol</h1>
+    <div class="section">
+        <h2>Informações da Biblioteca</h2>
+        <div id="info-container"></div>
+    </div>
+    
+    <div class="section">
+        <h2>Lista de Livros</h2>
+        <ol id="book-list" class="book-list"></ol>
+    </div>
+    
+    <div class="section">
+        <h2>Adicionar Livro</h2>
+        <input type="text" id="new-book" placeholder="Digite o título do livro">
+        <button onclick="addBook()">Adicionar Livro</button>
+    </div>
+    
+    <div class="section">
+        <h2>Buscar Livro</h2>
+        <input type="text" id="search-book" placeholder="Digite o título para buscar">
+        <button onclick="searchBook()">Buscar Livro</button>
+        <div id="search-result" class="result"></div>
+    </div>
+    
+</body>
+</html>
